@@ -1,0 +1,15 @@
+
+{
+  "name": "best-burger",
+  "version": "1.0.0",
+  "description": "Best Burger Telegram Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "telegraf": "^4.16.3"
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1796664612693,
+    "userId": 8205216797,
+    "firstName": "Sadoqat",
+    "phone": "+998971242207",
+    "items": [
+      {
+        "productId": 2,
+        "name": "Margarita Pitsa",
+        "price": 48000,
+        "quantity": 1
+      },
+      {
+        "productId": 5,
+        "name": "Tovuqli Pitsa (Chiken)",
+        "price": 55000,
+        "quantity": 1
+      }
+    ],
+    "total": 103000,
+    "address": "mahhallla",
+    "latitude": null,
+    "longitude": null,
+    "payment": "Naqd pul",
+    "status": "Yetkazildi",
+    "createdAt": "2026-12-07T17:30:12.693Z"
+  }
+]
